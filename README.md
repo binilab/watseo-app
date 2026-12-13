@@ -228,10 +228,10 @@ DB 스키마는 `supabase/migrations/` 에서 확인할 수 있습니다.
 - [x] 귀가 기록
 - [x] 마이 탭
 - [x] 오류 안내 문구
-- [x] 실제 푸시 알림
 - [x] Android 실기기 테스트
 
 ### 제외 / 다음 업데이트
+- [ ] 실제 푸시 알림 (`feature/final-release-flow` 브랜치에서 작업 중, main에는 아직 넣지 않음)
 - [ ] 앱스토어 / 플레이스토어 정식 배포
 - [ ] UI/UX 추가 개선
 - [ ] TestFlight / Play Console 내부 테스트
