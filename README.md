@@ -215,6 +215,10 @@ EXPO_PUBLIC_SUPABASE_ANON_KEY=
 
 DB 스키마는 `supabase/migrations/` 에서 확인할 수 있습니다.
 
+## Firebase 설정 파일
+
+저장소에 있는 `google-services.json`은 Android 빌드에 들어가는 Firebase 클라이언트 설정 파일입니다. 안에 있는 API 키는 앱 안에 그대로 들어가는 값이라 비밀 키가 아니고, Google Cloud에서 FCM Registration API와 Firebase Installations API만 쓸 수 있게 제한되어 있습니다. 서버용 Firebase 서비스 계정 키는 저장소에 올리지 않았습니다.
+
 ---
 
 ## 현재 MVP 범위
